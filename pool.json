@@ -1,118 +1,118 @@
 {
- "updated": "2026-12-27 11:00:52 UTC",
+ "updated": "2026-12-27 12:00:52 UTC",
  "count": 16,
  "results": [
   {
    "kind": "ss",
-   "latency_ms": 113.6,
-   "exit_ip": "212.17.233.180",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.180:19999#[🇩🇪]t.me/ConfigsHub",
-   "label": "[🇩🇪]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 113.9,
+   "latency_ms": 116.9,
    "exit_ip": "104.250.162.55",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.54:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
    "label": "🌟 @MTproxy22_v2ray"
   },
   {
    "kind": "ss",
-   "latency_ms": 117.9,
-   "exit_ip": "134.195.199.19",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9846.shopingggg.ir:19999#%D9%87%D8%B1%20%D9%87%D9%81%D8%AA%D9%87%20%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D9%87%D8%AF%DB%8C%D9%87",
-   "label": "هر هفته مسابقه کانفیگ هدیه"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 121.5,
+   "latency_ms": 128.1,
    "exit_ip": "104.250.162.57",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
    "label": "🌟 @MTproxy22_v2ray"
   },
   {
    "kind": "ss",
-   "latency_ms": 122.4,
-   "exit_ip": "23.166.88.113",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.113:19999#@MigMigVPNSHOP",
-   "label": "@MigMigVPNSHOP"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 124.8,
+   "latency_ms": 128.8,
    "exit_ip": "172.99.189.63",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.63:19999#%F0%9F%87%AB%F0%9F%87%B7%20%40v2noiz%20%F0%9F%91%88%20%D8%A8%DB%8C%D8%A7%20%DA%86%D9%86%D9%84%D9%85%20%D9%88%D8%B5%D9%84%20%D8%A8%D9%85%D9%88%D9%86%DB%8C",
    "label": "🇫🇷 @v2noiz 👈 بیا چنلم وصل بمونی"
   },
   {
    "kind": "ss",
-   "latency_ms": 127.8,
+   "latency_ms": 130.7,
    "exit_ip": "91.134.35.25",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.35.25:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
    "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
   },
   {
    "kind": "ss",
-   "latency_ms": 132.9,
-   "exit_ip": "198.244.167.90",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.167.90:19999#%20haj_config%40%F0%9F%91%88%20%D8%A8%DB%8C%D8%A7%20%DA%86%D9%86%D9%84%D9%85%20%D9%88%D8%B5%D9%84%20%D8%A8%D9%85%D9%88%D9%86%DB%8C",
-   "label": " haj_config@👈 بیا چنلم وصل بمونی"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 134.2,
-   "exit_ip": "79.127.141.103",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.141.103:19999?udp=1#[🇩🇪]t.me/ConfigsHub",
-   "label": "[🇩🇪]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 134.2,
+   "latency_ms": 133.4,
    "exit_ip": "163.123.193.24",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.79.185.165:443#%F0%9F%92%9C%20%40Configvibes",
-   "label": "💜 @Configvibes"
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.202.140:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+   "label": "🔰 @prrofile_purple (تلگرام)"
   },
   {
    "kind": "ss",
-   "latency_ms": 134.5,
+   "latency_ms": 135.6,
    "exit_ip": "198.244.202.121",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.121:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
    "label": "⚡@BaleNet | چنل کانفیگ رایگان⚡️"
   },
   {
    "kind": "ss",
-   "latency_ms": 134.7,
-   "exit_ip": "57.128.141.208",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.128.141.208:19999#%F0%9F%A4%96haj_config1_bot%40%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
-   "label": "🤖haj_config1_bot@| تست رایگان از ربات🤖"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 135.3,
-   "exit_ip": "163.123.193.9",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.120.180.230:443#%40SHADOW_NET1%20-%20%F0%9F%90%A6%E2%80%8D%F0%9F%94%A5",
-   "label": "@SHADOW_NET1 - 🐦‍🔥"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 136.4,
-   "exit_ip": "163.123.193.23",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.124.50:443#%F0%9F%92%9C%20%40Configvibes",
-   "label": "💜 @Configvibes"
+   "latency_ms": 135.7,
+   "exit_ip": "46.105.222.156",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.156:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
+   "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
   },
   {
    "kind": "ss",
    "latency_ms": 137.1,
+   "exit_ip": "198.244.167.155",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.167.155:19999#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E",
+   "label": "💎یکماهه 60 تومن|@BaleNet_robot💎"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 138.4,
+   "exit_ip": "198.244.202.140",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.202.140:19999#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E",
+   "label": "💎یکماهه 60 تومن|@BaleNet_robot💎"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 141.8,
+   "exit_ip": "138.2.131.138",
+   "raw": "vless://5ae7ae09-9218-4c8b-aca8-6346cb323706@138.2.131.138:443?path=%2F&security=none&encryption=none&host=138.2.131.138&type=ws#%F0%9F%87%A9%F0%9F%87%AA%40vpn_star77",
+   "label": "🇩🇪@vpn_star77"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 145.8,
+   "exit_ip": "198.244.212.134",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.212.134:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
+   "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 153.9,
    "exit_ip": "198.244.213.46",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.213.46:19999#haj_config%20%40%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%94%A5%D8%AF%D9%87%20%DA%AF%DB%8C%DA%AF%20%D8%AA%D8%A7%D9%86%D9%84%20%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C%20%D9%81%D9%82%D8%B769%D8%AA%D9%88%D9%85%D9%86%20%D8%8C%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%20%D8%A8%D8%AF%D9%88%D9%86%20%D9%82%D8%B7%D8%B9%DB%8C%F0%9F%98%8D",
    "label": "haj_config @❤️‍🔥ده گیگ تانل اختصاصی فقط69تومن ،پایدار بدون قطعی😍"
   },
   {
+   "kind": "vless",
+   "latency_ms": 161.3,
+   "exit_ip": "93.114.56.79",
+   "raw": "vless://3eebb901-0397-4880-9214-da45609212fe@93.114.56.79:60201?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp&allowInsecure=1&insecure=1#8",
+   "label": "8"
+  },
+  {
    "kind": "ss",
-   "latency_ms": 143.4,
-   "exit_ip": "198.244.167.155",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.167.155:19999#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E",
-   "label": "💎یکماهه 60 تومن|@BaleNet_robot💎"
+   "latency_ms": 164.2,
+   "exit_ip": "198.244.167.90",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.167.90:19999#%20haj_config%40%F0%9F%91%88%20%D8%A8%DB%8C%D8%A7%20%DA%86%D9%86%D9%84%D9%85%20%D9%88%D8%B5%D9%84%20%D8%A8%D9%85%D9%88%D9%86%DB%8C",
+   "label": " haj_config@👈 بیا چنلم وصل بمونی"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 168.7,
+   "exit_ip": "79.127.184.117",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9538.shopingggg.ir:19999#%DA%A9%D9%BE%D8%B4%D9%86%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%87%20%D8%B4%D9%88%D8%AF",
+   "label": "کپشن خوانده شود"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 177.9,
+   "exit_ip": "163.123.193.24",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#%40SHADOW_NET1%20-%20%F0%9F%90%A6%E2%80%8D%F0%9F%94%A5",
+   "label": "@SHADOW_NET1 - 🐦‍🔥"
   }
  ],
  "server_ip": "141.227.149.108",
