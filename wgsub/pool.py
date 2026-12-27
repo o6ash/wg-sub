@@ -469,7 +469,11 @@ def publish(results: list[Result], extra: dict | None = None) -> dict:
     """Write pool files and git-push them to o6ash/wg-sub."""
     good = [r for r in results if r.ok]
     good.sort(key=rank_key)
-    good = good[:POOL_KEEP]
+    v2 = [r for r in good if r.candidate.kind != "wireguard"][:POOL_KEEP]
+    # WireGuard (mostly Cloudflare/WARP exits) is a tail fallback only: added
+    # when the v2ray side is thin, never displacing a working v2ray entry.
+    wg = [r for r in good if r.candidate.kind == "wireguard"][:max(0, POOL_KEEP - len(v2))]
+    good = v2 + wg if len(v2) >= 4 else (v2 + wg)[:POOL_KEEP]
     all_lines = [r.candidate.raw for r in good]
 
     DATA.mkdir(exist_ok=True)
