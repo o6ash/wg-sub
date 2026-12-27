@@ -72,13 +72,13 @@ def build() -> dict:
         groups.append({
             "type": "urltest", "tag": "v2", "outbounds": v2tags,
             "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
-            "interrupt_exist_connections": True,
+            "interrupt_exist_connections": False,
         })
     if wgtags:
         groups.append({
             "type": "urltest", "tag": "wg", "outbounds": wgtags,
             "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
-            "interrupt_exist_connections": True,
+            "interrupt_exist_connections": False,
         })
     # Top group: v2ray first; the wg group only takes over when v2 fails the
     # URL test (nested urltest members are dialed through, so their own
@@ -88,7 +88,7 @@ def build() -> dict:
     outbounds.insert(0, {
         "type": "urltest", "tag": "auto", "outbounds": top_members,
         "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
-        "interrupt_exist_connections": True,
+        "interrupt_exist_connections": False,
     })
     cfg = {
         "log": {"level": "warn", "timestamp": True},
