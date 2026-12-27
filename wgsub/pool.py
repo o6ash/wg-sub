@@ -478,15 +478,18 @@ def git_push() -> str:
                 break
     if not tok:
         return "no token"
+    subprocess.run(["git", "-C", str(ROOT), "config", "user.name", "wg-pool"], capture_output=True)
+    subprocess.run(["git", "-C", str(ROOT), "config", "user.email", "o6ash@users.noreply.github.com"], capture_output=True)
     subprocess.run(["git", "-C", str(ROOT), "add", "-A"], capture_output=True, text=True)
     diff = subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"], capture_output=True)
     if diff.returncode == 0:
         return "no change"
-    subprocess.run(["git", "-C", str(ROOT), "commit", "-m",
+    subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m",
                     "chore: refresh egress pool"], capture_output=True, text=True)
-    remote = subprocess.run(["git", "-C", str(ROOT), "remote", "get-url", "origin"],
-                            capture_output=True, text=True).stdout.strip()
-    auth = remote.replace("https://", f"https://x-access-token:{tok}@")
-    r = subprocess.run(["git", "-C", str(ROOT), "push", auth, "HEAD:main"],
-                       capture_output=True, text=True)
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+    helper = '!f(){ echo username=x-access-token; echo password=$GIT_PUSH_TOKEN; };f'
+    r = subprocess.run(
+        ["git", "-C", str(ROOT), "-c", f"credential.helper={helper}", "push", "origin", "HEAD:main"],
+        capture_output=True, text=True, env=dict(env, GIT_PUSH_TOKEN=tok),
+    )
     return "pushed" if r.returncode == 0 else f"push failed: {r.stderr[-200:]}"
