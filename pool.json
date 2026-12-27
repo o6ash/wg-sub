@@ -1,118 +1,118 @@
 {
- "updated": "2026-12-27 19:00:41 UTC",
+ "updated": "2026-12-27 20:00:42 UTC",
  "count": 16,
  "results": [
   {
    "kind": "ss",
-   "latency_ms": 136.2,
-   "exit_ip": "57.129.130.176",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.130.176:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
-   "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
+   "latency_ms": 132.1,
+   "exit_ip": "91.134.35.19",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.35.19:19999#[🇫🇷]t.me/ConfigsHub",
+   "label": "[🇫🇷]t.me/ConfigsHub"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 135.0,
+   "exit_ip": "38.109.228.76",
+   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.76:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[🇫🇷]t.me/ConfigsHub",
+   "label": "[🇫🇷]t.me/ConfigsHub"
   },
   {
    "kind": "ss",
-   "latency_ms": 139.7,
+   "latency_ms": 138.1,
+   "exit_ip": "163.123.193.23",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@3.70.204.231:443#@horizonvpnn",
+   "label": "@horizonvpnn"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 139.2,
    "exit_ip": "141.94.154.95",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@141.94.154.95:19999#[🇫🇷]t.me/ConfigsHub",
    "label": "[🇫🇷]t.me/ConfigsHub"
   },
   {
+   "kind": "vless",
+   "latency_ms": 148.4,
+   "exit_ip": "46.225.142.39",
+   "raw": "vless://ss-TELEGRAM-ID-%40conf0088@img.tworiverssoftware.com:2052?encryption=none&type=grpc&security=none&serviceName=penguinmedia.co.uk&insecure=1&allowInsecure=1#%F0%9F%87%A9%F0%9F%87%AA%E2%81%B4%E2%87%B6%F0%9D%90%952%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%B2_%F0%9D%90%80%F0%9D%90%8C%20%E0%BF%87%20%F0%9F%8E%85%E3%80%984%E3%80%99",
+   "label": "🇩🇪⁴⇶𝐕2𝐫𝐚𝐲_𝐀𝐌 ࿇ 🎅〘4〙"
+  },
+  {
    "kind": "ss",
-   "latency_ms": 153.3,
+   "latency_ms": 159.9,
    "exit_ip": "172.99.190.137",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.137:19999#[🇬🇧]t.me/ConfigsHub",
    "label": "[🇬🇧]t.me/ConfigsHub"
   },
   {
    "kind": "ss",
-   "latency_ms": 155.6,
-   "exit_ip": "38.114.120.100",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.100:19999?udp=1#[🇬🇧]t.me/ConfigsHub",
-   "label": "[🇬🇧]t.me/ConfigsHub"
+   "latency_ms": 165.8,
+   "exit_ip": "163.123.193.23",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.224.218.197:443#@horizonvpnn",
+   "label": "@horizonvpnn"
   },
   {
    "kind": "vless",
-   "latency_ms": 161.0,
-   "exit_ip": "147.45.50.220",
-   "raw": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.163:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=firefox&spx=%2F&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#[🇳🇱]t.me/ConfigsHub",
-   "label": "[🇳🇱]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 167.2,
-   "exit_ip": "193.178.31.9",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.78.9:19999#[🇪🇸]t.me/ConfigsHub",
-   "label": "[🇪🇸]t.me/ConfigsHub"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 168.4,
+   "latency_ms": 167.3,
    "exit_ip": "57.128.117.185",
    "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.117.185:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇫🇷]t.me/ConfigsHub",
    "label": "[🇫🇷]t.me/ConfigsHub"
   },
   {
    "kind": "vless",
-   "latency_ms": 172.4,
-   "exit_ip": "5.75.168.82",
-   "raw": "vless://0008345d-3a34-4f77-9920-d06f27d6010e@grq3.sublinkplas.ir:64361?encryption=none&type=tcp&security=reality&headerType=none&sni=play.google.com&fp=firefox&insecure=1&allowInsecure=1&pbk=BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM&sid=aa74a7a98e86f2ed&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20%40config_star1",
-   "label": "🇩🇪 @config_star1"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 175.7,
-   "exit_ip": "5.75.168.82",
-   "raw": "vless://94fa97a6-ae3a-4cb2-9852-7ec06f5d8104@grq3.sublinkplas.ir:64361?encryption=none&type=tcp&security=reality&headerType=none&sni=play.google.com&fp=firefox&insecure=1&allowInsecure=1&pbk=BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM&sid=aa74a7a98e86f2ed&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20%40config_star1",
-   "label": "🇩🇪 @config_star1"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 184.1,
-   "exit_ip": "162.19.28.118",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.19.28.118:19999#[🇫🇷]t.me/ConfigsHub",
-   "label": "[🇫🇷]t.me/ConfigsHub"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 193.1,
+   "latency_ms": 173.6,
    "exit_ip": "57.128.126.34",
    "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.126.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[🇫🇷]t.me/ConfigsHub",
    "label": "[🇫🇷]t.me/ConfigsHub"
   },
   {
-   "kind": "ss",
-   "latency_ms": 200.1,
-   "exit_ip": "38.86.135.116",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.86.135.116:19999#[🇺🇸]t.me/ConfigsHub",
-   "label": "[🇺🇸]t.me/ConfigsHub"
+   "kind": "vless",
+   "latency_ms": 176.5,
+   "exit_ip": "147.45.50.220",
+   "raw": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.163:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=firefox&spx=%2F&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#[🇳🇱]t.me/ConfigsHub",
+   "label": "[🇳🇱]t.me/ConfigsHub"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 182.8,
+   "exit_ip": "46.225.142.39",
+   "raw": "vless://ss-TELEGRAM-ID-%40conf0088@img.tworiverssoftware.com:2086?encryption=none&type=ws&security=none&path=%2F&host=dawntaylorbeauty.co.uk&insecure=1&allowInsecure=1#%F0%9F%87%A9%F0%9F%87%AA%C2%B2%E2%87%B6%F0%9D%90%952%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%B2_%F0%9D%90%80%F0%9D%90%8C%20%E0%BF%87%20%F0%9F%8E%85%E3%80%982%E3%80%99",
+   "label": "🇩🇪²⇶𝐕2𝐫𝐚𝐲_𝐀𝐌 ࿇ 🎅〘2〙"
   },
   {
    "kind": "ss",
-   "latency_ms": 204.1,
-   "exit_ip": "142.202.49.75",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.75:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
-   "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
+   "latency_ms": 198.2,
+   "exit_ip": "89.222.112.206",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-nl1782.shopingggg.ir:19999#https%3A//t.me/v2ray_Mammad%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%DB%8C",
+   "label": "https://t.me/v2ray_Mammad کانال تلگرامی"
   },
   {
    "kind": "ss",
-   "latency_ms": 204.9,
-   "exit_ip": "38.86.135.243",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.86.135.243:19999#[🇺🇸]t.me/ConfigsHub",
-   "label": "[🇺🇸]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 205.9,
+   "latency_ms": 201.4,
    "exit_ip": "38.107.226.252",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.252:19999#[🇺🇸]t.me/ConfigsHub",
    "label": "[🇺🇸]t.me/ConfigsHub"
   },
   {
    "kind": "ss",
-   "latency_ms": 206.3,
-   "exit_ip": "163.123.193.23",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.224.218.197:443#@horizonvpnn",
-   "label": "@horizonvpnn"
+   "latency_ms": 206.0,
+   "exit_ip": "79.127.184.117",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9538.shopingggg.ir:19999#%DA%A9%D9%BE%D8%B4%D9%86%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%87%20%D8%B4%D9%88%D8%AF",
+   "label": "کپشن خوانده شود"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 221.8,
+   "exit_ip": "34.255.236.200",
+   "raw": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#[🇮🇪]t.me/ConfigsHub",
+   "label": "[🇮🇪]t.me/ConfigsHub"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 224.1,
+   "exit_ip": "154.62.226.179",
+   "raw": "vless://f357b6d2-3b94-4f7e-9427-e17738544c7c@154.62.226.179:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SXEvAlWSpx8VROCOaaExX_U8UIvs7yzGVgJ1yssN9lA&security=reality&sid=e2632df1b15fa649&sni=www.ubuntu.com&type=tcp#[🇪🇸]t.me/ConfigsHub",
+   "label": "[🇪🇸]t.me/ConfigsHub"
   }
  ],
  "server_ip": "141.227.149.108",
