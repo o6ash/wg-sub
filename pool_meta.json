@@ -1,101 +1,101 @@
 {
- "updated": "2026-12-27 04:00:45 UTC",
+ "updated": "2026-12-27 05:00:49 UTC",
  "items": [
   {
    "kind": "ss",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.89:19999#%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%9A%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%A0%20%E2%9E%A0%20@ElVPN_Official",
-   "latency_ms": 105.8,
+   "latency_ms": 105.6,
    "exit_ip": "23.166.88.89"
   },
   {
    "kind": "ss",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.113:19999#@MigMigVPNSHOP",
-   "latency_ms": 118.2,
+   "latency_ms": 112.4,
    "exit_ip": "23.166.88.113"
   },
   {
    "kind": "ss",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.63:19999#%F0%9F%87%AB%F0%9F%87%B7%20%40v2noiz%20%F0%9F%91%88%20%D8%A8%DB%8C%D8%A7%20%DA%86%D9%86%D9%84%D9%85%20%D9%88%D8%B5%D9%84%20%D8%A8%D9%85%D9%88%D9%86%DB%8C",
-   "latency_ms": 118.4,
-   "exit_ip": "172.99.189.63"
-  },
-  {
-   "kind": "ss",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9846.shopingggg.ir:19999#%D9%87%D8%B1%20%D9%87%D9%81%D8%AA%D9%87%20%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D9%87%D8%AF%DB%8C%D9%87",
-   "latency_ms": 119.3,
+   "latency_ms": 112.7,
    "exit_ip": "134.195.199.19"
   },
   {
    "kind": "ss",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.35.25:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
-   "latency_ms": 128.7,
-   "exit_ip": "91.134.35.25"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.202.140:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-   "latency_ms": 129.5,
-   "exit_ip": "163.123.193.24"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.121:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
-   "latency_ms": 131.1,
-   "exit_ip": "198.244.202.121"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.91.169:443#%E2%98%A08",
-   "latency_ms": 132.5,
-   "exit_ip": "163.123.193.23"
-  },
-  {
-   "kind": "vless",
-   "raw": "vless://5ae7ae09-9218-4c8b-aca8-6346cb323706@138.2.131.138:443?path=%2F&security=none&encryption=none&host=138.2.131.138&type=ws#%F0%9F%87%A9%F0%9F%87%AA%40vpn_star77",
-   "latency_ms": 132.9,
-   "exit_ip": "138.2.131.138"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9538.shopingggg.ir:19999#%DA%A9%D9%BE%D8%B4%D9%86%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%87%20%D8%B4%D9%88%D8%AF",
-   "latency_ms": 135.3,
-   "exit_ip": "79.127.184.117"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40V2rayNGVPN%20%3E%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86",
-   "latency_ms": 138.0,
-   "exit_ip": "193.29.139.198"
-  },
-  {
-   "kind": "ss",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.128:19999#%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%9A%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%A0%20%E2%9E%A0%20@ElVPN_Official",
-   "latency_ms": 140.2,
+   "latency_ms": 116.7,
    "exit_ip": "167.17.64.128"
   },
   {
    "kind": "ss",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.124.50:443#%F0%9F%92%9C%20%40Configvibes",
-   "latency_ms": 141.0,
-   "exit_ip": "163.123.193.23"
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.63:19999#%F0%9F%87%AB%F0%9F%87%B7%20%40v2noiz%20%F0%9F%91%88%20%D8%A8%DB%8C%D8%A7%20%DA%86%D9%86%D9%84%D9%85%20%D9%88%D8%B5%D9%84%20%D8%A8%D9%85%D9%88%D9%86%DB%8C",
+   "latency_ms": 123.2,
+   "exit_ip": "172.99.189.63"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.35.25:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
+   "latency_ms": 126.5,
+   "exit_ip": "91.134.35.25"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.79.185.165:443#%F0%9F%92%9C%20%40Configvibes",
+   "latency_ms": 130.9,
+   "exit_ip": "163.123.193.24"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.202.140:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+   "latency_ms": 131.2,
+   "exit_ip": "163.123.193.24"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.68.94.180:443#%F0%9F%92%9C%20%40Configvibes",
+   "latency_ms": 131.6,
+   "exit_ip": "163.123.193.24"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
+   "latency_ms": 132.6,
+   "exit_ip": "104.250.162.57"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.121:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
+   "latency_ms": 137.2,
+   "exit_ip": "198.244.202.121"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9538.shopingggg.ir:19999#%DA%A9%D9%BE%D8%B4%D9%86%20%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%87%20%D8%B4%D9%88%D8%AF",
+   "latency_ms": 143.3,
+   "exit_ip": "79.127.184.117"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.4.81:443#14141@proxy_online_net",
+   "latency_ms": 146.3,
+   "exit_ip": "163.123.193.5"
+  },
+  {
+   "kind": "ss",
+   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40V2rayNGVPN%20%3E%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86",
+   "latency_ms": 147.1,
+   "exit_ip": "193.29.139.198"
   },
   {
    "kind": "vless",
-   "raw": "vless://3eebb901-0397-4880-9214-da45609212fe@93.114.56.79:60201?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp&allowInsecure=1&insecure=1#8",
-   "latency_ms": 156.7,
-   "exit_ip": "93.114.56.79"
+   "raw": "vless://5ae7ae09-9218-4c8b-aca8-6346cb323706@138.2.131.138:443?path=%2F&security=none&encryption=none&host=138.2.131.138&type=ws#%F0%9F%87%A9%F0%9F%87%AA%40vpn_star77",
+   "latency_ms": 147.8,
+   "exit_ip": "138.2.131.138"
   },
   {
    "kind": "ss",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
-   "latency_ms": 162.9,
-   "exit_ip": "54.36.26.147"
-  },
-  {
-   "kind": "ss",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dWZPTmc0cXM4OWFqNzZITW5tdVN5ODBlNmR0dnBRbDBTUnBTQUNsUmJpZz0@108.130.104.205:443#14139@proxy_online_net",
-   "latency_ms": 165.9,
-   "exit_ip": "163.123.193.7"
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.145.2:443#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2006",
+   "latency_ms": 149.1,
+   "exit_ip": "163.123.193.24"
   }
  ]
 }
