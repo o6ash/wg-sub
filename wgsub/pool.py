@@ -39,6 +39,13 @@ TEST_URL = "http://api.ipify.org"
 TEST_TIMEOUT = 6.0
 SERVER_IP_URLS = ("https://api.ipify.org",)
 
+# Cloudflare WARP / proxy egress ranges — a WG config that exits here is just
+# WARP again, so those go to the bottom of the pool.
+CF_NETS = (
+    "104.16.0.0/12", "172.64.0.0/13", "162.159.0.0/16",
+    "188.114.96.0/20", "2606:4700::/32",
+)
+
 DEFAULT_ENV = "/home/ubuntu/projects/v2get/.env"
 WG_GROUP = "v2raycollectorgroup"
 WG_TOPIC = 318336          # WireGuard topic id in v2raycollectorgroup
@@ -46,7 +53,8 @@ WG_LIMIT = 80              # read at most this many messages in the topic
 WG_SINCE_DAYS = 3          # new configs in the topic, last N days
 SINGBOX_BIN = "sing-box"
 MAX_CANDIDATES = 40
-POOL_KEEP = 12             # how many tested-good configs to publish
+MAX_LINKS = 220            # v2ray links to probe (v2get active pool is ~200)
+POOL_KEEP = 16             # how many tested-good configs to publish
 
 
 @dataclass
@@ -66,6 +74,30 @@ class Result:
     latency_ms: float = 0.0
     exit_ip: str = ""
     error: str = ""
+
+
+def is_cloudflare_exit(ip: str) -> bool:
+    """True when the exit IP belongs to Cloudflare (i.e. WARP-like egress)."""
+    import ipaddress
+
+    try:
+        addr = ipaddress.ip_address(ip)
+    except ValueError:
+        return False
+    for net in CF_NETS:
+        try:
+            if addr in ipaddress.ip_network(net):
+                return True
+        except ValueError:
+            continue
+    return False
+
+
+def rank_key(r: "Result") -> tuple:
+    """v2ray links first, Cloudflare/WARP exits last, then by latency."""
+    v2 = r.candidate.kind != "wireguard"
+    cf = is_cloudflare_exit(r.exit_ip)
+    return (0 if v2 else 1, 1 if cf else 0, r.latency_ms)
 
 
 # ---------------------------------------------------------------- utilities
@@ -203,12 +235,14 @@ def link_to_outbound(raw: str, tag: str) -> dict | None:
             if q.get("flow"):
                 ob["flow"] = q["flow"]
             tls = {}
+            snihost = q.get("sni") or q.get("host") or ""
             if q.get("security") in ("tls", "reality"):
                 tls["enabled"] = True
-                if q.get("sni"):
-                    tls["server_name"] = q["sni"]
-                if q.get("fp"):
-                    tls["utls"] = {"enabled": True, "fingerprint": q["fp"]}
+                if snihost:
+                    tls["server_name"] = snihost
+                fp = q.get("fp") or ("chrome" if q.get("security") == "reality" else "")
+                if fp:
+                    tls["utls"] = {"enabled": True, "fingerprint": fp}
                 if q.get("alpn"):
                     tls["alpn"] = q["alpn"].split(",")
                 if q.get("security") == "reality" or q.get("pbk"):
@@ -216,7 +250,10 @@ def link_to_outbound(raw: str, tag: str) -> dict | None:
             if tls:
                 ob["tls"] = tls
             if q.get("type") == "ws":
-                ob["transport"] = {"type": "ws", "path": q.get("path", "/"), "headers": {"Host": q.get("host", "")}}
+                tr = {"type": "ws", "path": q.get("path", "/")}
+                if q.get("host") or snihost:
+                    tr["headers"] = {"Host": q.get("host") or snihost}
+                ob["transport"] = tr
             elif q.get("type") == "grpc":
                 ob["transport"] = {"type": "grpc", "service_name": q.get("serviceName", "")}
             elif q.get("type") in ("http", "h2"):
@@ -431,9 +468,8 @@ def probe_all(candidates: list[Candidate], concurrency: int = 8) -> list[Result]
 def publish(results: list[Result], extra: dict | None = None) -> dict:
     """Write pool files and git-push them to o6ash/wg-sub."""
     good = [r for r in results if r.ok]
-    good.sort(key=lambda r: (r.latency_ms, r.candidate.kind))
+    good.sort(key=rank_key)
     good = good[:POOL_KEEP]
-    lines = [r.candidate.raw for r in good if r.candidate.kind == "wireguard"]
     all_lines = [r.candidate.raw for r in good]
 
     DATA.mkdir(exist_ok=True)

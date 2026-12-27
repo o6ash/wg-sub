@@ -17,8 +17,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from wgsub.pool import (  # noqa: E402
-    Candidate, MAX_CANDIDATES, POOL_KEEP, collect_v2get, collect_wg,
-    fingerprint, git_push, load_env, probe_all, publish, server_ip,
+    Candidate, MAX_CANDIDATES, MAX_LINKS, POOL_KEEP, collect_v2get, collect_wg,
+    fingerprint, git_push, is_cloudflare_exit, load_env, probe_all, publish,
+    rank_key, server_ip,
 )
 
 
@@ -63,18 +64,19 @@ def main() -> int:
         print("nothing to probe")
         return 1
 
-    # probe: wireguard first (smaller, fastest), then links; cap total
+    # probe: v2ray links first (the fresher, non-WARP egress), WG topic as fallback
+    links = [c for c in uniq if c.kind != "wireguard"][:MAX_LINKS]
     wg = [c for c in uniq if c.kind == "wireguard"][:MAX_CANDIDATES]
-    links = [c for c in uniq if c.kind != "wireguard"][:MAX_CANDIDATES]
-    batch = wg + links
+    batch = links + wg
     t0 = time.monotonic()
-    results = probe_all(batch)
+    results = probe_all(batch, concurrency=12)
     dt = time.monotonic() - t0
     good = [r for r in results if r.ok]
-    print(f"probed {len(batch)} in {dt:.1f}s: {len(good)} good, {len(batch)-len(good)} failed",
-          flush=True)
-    for r in sorted(good, key=lambda r: r.latency_ms)[:15]:
-        print(f"  OK {r.latency_ms:7.0f}ms {r.candidate.kind:9s} {r.candidate.label[:34]:34s} "
+    print(f"probed {len(batch)} (links={len(links)}, wg={len(wg)}) in {dt:.1f}s: "
+          f"{len(good)} good, {len(batch)-len(good)} failed", flush=True)
+    for r in sorted(good, key=rank_key)[:18]:
+        print(f"  OK {r.latency_ms:7.0f}ms {r.candidate.kind:9s} "
+              f"{'CF' if is_cloudflare_exit(r.exit_ip) else '  '} {r.candidate.label[:30]:30s} "
               f"-> {r.exit_ip}", flush=True)
     fails: dict[str, int] = {}
     for r in results:
@@ -86,7 +88,8 @@ def main() -> int:
     if args.dry_run:
         print(json.dumps({"good": len(good),
                           "top": [{"kind": r.candidate.kind, "ms": round(r.latency_ms),
-                                   "ip": r.exit_ip} for r in sorted(good, key=lambda x: x.latency_ms)[:5]]}))
+                                   "ip": r.exit_ip, "cf": is_cloudflare_exit(r.exit_ip)}
+                                  for r in sorted(good, key=rank_key)[:8]]}))
         return 0
 
     own = server_ip()

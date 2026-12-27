@@ -51,7 +51,8 @@ def build() -> dict:
     meta = json.loads(META.read_text()) if META.exists() else {"items": []}
     outbounds: list[dict] = []
     endpoints: list[dict] = []
-    tags: list[str] = []
+    v2tags: list[str] = []
+    wgtags: list[str] = []
     for i, item in enumerate(meta.get("items", [])):
         tag = f"p{i}"
         ob = _item_to_ob(item, tag)
@@ -59,22 +60,36 @@ def build() -> dict:
             continue
         if ob.get("type") == "wireguard":
             endpoints.append(ob)
+            wgtags.append(tag)
         else:
             outbounds.append(ob)
-        tags.append(tag)
-    if not tags:
+            v2tags.append(tag)
+    if not v2tags and not wgtags:
         raise SystemExit("router: pool is empty, refusing to build")
 
-    group = {
-        "type": "urltest",
-        "tag": "auto",
-        "outbounds": tags,
-        "url": "http://api.ipify.org",
-        "interval": "2m",
-        "tolerance": 50,
+    groups: list[dict] = []
+    if v2tags:
+        groups.append({
+            "type": "urltest", "tag": "v2", "outbounds": v2tags,
+            "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
+            "interrupt_exist_connections": True,
+        })
+    if wgtags:
+        groups.append({
+            "type": "urltest", "tag": "wg", "outbounds": wgtags,
+            "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
+            "interrupt_exist_connections": True,
+        })
+    # Top group: v2ray first; the wg group only takes over when v2 fails the
+    # URL test (nested urltest members are dialed through, so their own
+    # sub-test decides whether that tier is usable at all).
+    top_members = [g["tag"] for g in groups]
+    outbounds = groups + outbounds
+    outbounds.insert(0, {
+        "type": "urltest", "tag": "auto", "outbounds": top_members,
+        "url": "http://api.ipify.org", "interval": "2m", "tolerance": 50,
         "interrupt_exist_connections": True,
-    }
-    outbounds.insert(0, group)
+    })
     cfg = {
         "log": {"level": "warn", "timestamp": True},
         "inbounds": [{
@@ -104,7 +119,7 @@ def main() -> int:
     ap.add_argument("--config", default=str(CONFIG))
     args = ap.parse_args()
     cfg = write_config(Path(args.config))
-    n = len(cfg["outbounds"]) - 1 + len(cfg.get("endpoints", []))
+    n = len([o for o in cfg["outbounds"] if o.get("type") not in ("urltest", "selector")]) + len(cfg.get("endpoints", []))
     print(f"router: wrote {args.config} with {n} entries", flush=True)
     if args.write_only:
         return 0
