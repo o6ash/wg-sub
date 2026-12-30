@@ -1,118 +1,118 @@
 {
- "updated": "2026-12-30 22:00:33 UTC",
+ "updated": "2026-12-30 23:00:34 UTC",
  "count": 16,
  "results": [
   {
    "kind": "ss",
-   "latency_ms": 117.9,
-   "exit_ip": "193.108.118.102",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.108.118.102:19999#@V2_MOD_SHOP",
-   "label": "@V2_MOD_SHOP"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 123.7,
-   "exit_ip": "167.17.64.245",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.245:19999#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
-   "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 125.1,
+   "latency_ms": 118.1,
    "exit_ip": "23.162.152.6",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.6:19999#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
    "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
   },
   {
    "kind": "ss",
-   "latency_ms": 131.1,
-   "exit_ip": "163.123.193.23",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.75.222.203:443#%F0%9F%A6%89%20%40Configvibes",
-   "label": "🦉 @Configvibes"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 135.6,
-   "exit_ip": "15.236.20.120",
-   "raw": "vless://464a5541-f5b0-436c-8a6c-10c8e1a82f32@15.236.20.120:443?security=reality&encryption=none&pbk=YNH1q4sh1KVm9P1GcuinJJWSa9nuxyRHXASxoOnn0nI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.agri-expert.fr&sid=4a0a869ee91231a4#[🇫🇷]t.me/ConfigsHub",
-   "label": "[🇫🇷]t.me/ConfigsHub"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 148.4,
-   "exit_ip": "172.99.189.82",
-   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.82:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&allowInsecure=1&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
-   "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 149.8,
-   "exit_ip": "163.123.193.23",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.237.50.148:443#@horizonvpnn",
-   "label": "@horizonvpnn"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 151.4,
-   "exit_ip": "38.114.120.212",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.212:19999#[🇬🇧]t.me/ConfigsHub",
-   "label": "[🇬🇧]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 152.4,
-   "exit_ip": "149.50.214.5",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-ch8688.shopingggg.ir:19999#%F0%9F%94%B5%20@v2rayyng7%2029%20%2810%2F08%29",
-   "label": "🔵 @v2rayyng7 29 (10/08)"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 154.9,
-   "exit_ip": "35.178.25.135",
-   "raw": "vless://464a5541-f5b0-436c-8a6c-10c8e1a82f32@35.178.25.135:443?security=reality&encryption=none&pbk=dBz_lTdwq2oEecsl-6WfwS4guryrVEp6jvtVFzeiTHM&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.hendy.co.uk&sid=a5e62406c8a34a7f#[🇬🇧]t.me/ConfigsHub",
-   "label": "[🇬🇧]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 156.9,
+   "latency_ms": 119.5,
    "exit_ip": "64.204.212.16",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.18:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
    "label": "🌟 @MTproxy22_v2ray"
   },
   {
+   "kind": "ss",
+   "latency_ms": 122.8,
+   "exit_ip": "167.17.64.245",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.245:19999#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
+   "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 132.0,
+   "exit_ip": "163.123.193.23",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.75.222.203:443#%F0%9F%A6%89%20%40Configvibes",
+   "label": "🦉 @Configvibes"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 132.3,
+   "exit_ip": "38.109.228.76",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.76:19999#@v2rayyng7Irancell%F0%9F%92%9Brightel%F0%9F%92%9C",
+   "label": "@v2rayyng7Irancell💛rightel💜"
+  },
+  {
    "kind": "vless",
-   "latency_ms": 160.5,
-   "exit_ip": "85.90.244.32",
-   "raw": "vless://6a13953a-ddec-431f-8e0e-d184e80a8087@95.135.125.222:443?security=reality&encryption=none&pbk=JHhSFq3bnjrXzmWdjCssqFoOc6Qqov9K14OIoVoTK2Y&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=144e8d0828689308#[🇳🇱]t.me/ConfigsHub",
+   "latency_ms": 133.9,
+   "exit_ip": "167.17.64.113",
+   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.113:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&allowInsecure=1&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
+   "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 138.1,
+   "exit_ip": "163.123.193.4",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.211.60.241:443#@horizonvpnn",
+   "label": "@horizonvpnn"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 138.7,
+   "exit_ip": "95.177.109.35",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.35:19999#[🇩🇪]t.me/ConfigsHub",
+   "label": "[🇩🇪]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 141.0,
+   "exit_ip": "193.29.139.171",
+   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@leviko-nl7156.shopingggg.ir:8080#[🇳🇱]t.me/ConfigsHub",
    "label": "[🇳🇱]t.me/ConfigsHub"
   },
   {
    "kind": "ss",
-   "latency_ms": 160.6,
-   "exit_ip": "92.223.88.176",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@92.223.88.176:19999#[🇱🇺]t.me/ConfigsHub",
-   "label": "[🇱🇺]t.me/ConfigsHub"
+   "latency_ms": 142.4,
+   "exit_ip": "163.123.193.9",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0=@47.87.185.136:443#@horizonvpnn",
+   "label": "@horizonvpnn"
   },
   {
    "kind": "ss",
-   "latency_ms": 161.4,
+   "latency_ms": 145.4,
+   "exit_ip": "107.181.134.76",
+   "raw": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206STlTSVNrdW9RRUxXWC9NM2pYbUoyNWpGWlZmZnZPYmp6YVBSYUt6SlFZND06TW1RZmtMTTB5MVB1aTRvMmZwaGxYanlhSjNkVHhhWWpWY1NEZzYrbExYMD0@107.181.134.76:1010#[🇬🇧]t.me/ConfigsHub",
+   "label": "[🇬🇧]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 149.8,
    "exit_ip": "107.181.134.76",
    "raw": "ss://2022-blake3-aes-256-gcm:I9SISkuoQELWX%2FM3jXmJ25jFZVffvObjzaPRaKzJQY4%3D:MmQfkLM0y1Pui4o2fphlXjyaJ3dTxaYjVcSDg6%2BlLX0%3D@107.181.134.76:1010?type=tcp#[🇬🇧]t.me/ConfigsHub",
    "label": "[🇬🇧]t.me/ConfigsHub"
   },
   {
    "kind": "vless",
-   "latency_ms": 166.1,
-   "exit_ip": "15.224.250.59",
-   "raw": "vless://7122b26b-d44f-4013-84c7-be94e324dea7@15.224.250.59:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dt3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws96-2b5b.ir-learn.com#[🇫🇷]t.me/ConfigsHub",
-   "label": "[🇫🇷]t.me/ConfigsHub"
+   "latency_ms": 151.1,
+   "exit_ip": "172.99.189.82",
+   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.82:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&allowInsecure=1&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc",
+   "label": "🇫🇷 Telegram 👉🏽 @Lent_Gc"
   },
   {
    "kind": "ss",
-   "latency_ms": 171.4,
-   "exit_ip": "163.123.193.23",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6VkFxTEFXOWJoanZ0eDhDc2FMRk5YdWdUd0J5TGM5eXB5VnRJOFMvYmNwcz0@54.170.141.25:443#%F0%9F%A6%89%20%40Configvibes",
-   "label": "🦉 @Configvibes"
+   "latency_ms": 153.8,
+   "exit_ip": "163.123.193.10",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.165.15:443#%E2%9C%A8%20%40Configvibes",
+   "label": "✨ @Configvibes"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 155.1,
+   "exit_ip": "38.114.120.212",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.212:19999#[🇬🇧]t.me/ConfigsHub",
+   "label": "[🇬🇧]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 161.0,
+   "exit_ip": "92.223.88.176",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@92.223.88.176:19999#[🇱🇺]t.me/ConfigsHub",
+   "label": "[🇱🇺]t.me/ConfigsHub"
   }
  ],
  "server_ip": "141.227.149.108",
