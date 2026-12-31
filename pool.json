@@ -1,118 +1,118 @@
 {
- "updated": "2026-12-31 22:00:27 UTC",
+ "updated": "2026-12-31 23:00:30 UTC",
  "count": 16,
  "results": [
   {
    "kind": "ss",
-   "latency_ms": 113.5,
-   "exit_ip": "95.177.109.37",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.37:19999#@V2_MOD_SHOP",
-   "label": "@V2_MOD_SHOP"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 113.8,
+   "latency_ms": 110.0,
    "exit_ip": "79.127.169.129",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.169.129:19999#@V2_MOD_SHOP",
    "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 113.9,
+   "latency_ms": 111.4,
    "exit_ip": "57.129.76.111",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@57.129.76.111:19999#@V2_MOD_SHOP",
    "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 115.0,
+   "latency_ms": 114.3,
    "exit_ip": "57.129.76.106",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@57.129.76.106:19999#@V2_MOD_SHOP",
    "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 126.2,
-   "exit_ip": "162.19.82.57",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.19.82.57:19999#@V2_MOD_SHOP",
+   "latency_ms": 120.1,
+   "exit_ip": "95.177.109.37",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.37:19999#@V2_MOD_SHOP",
    "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 127.8,
-   "exit_ip": "46.105.222.157",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.157:19999#@V2_MOD_SHOP",
-   "label": "@V2_MOD_SHOP"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 130.3,
-   "exit_ip": "91.134.35.11",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.35.11:19999#[🇫🇷]t.me/ConfigsHub",
-   "label": "[🇫🇷]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 130.4,
-   "exit_ip": "141.94.154.95",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@141.94.154.95:19999#[🇫🇷]t.me/ConfigsHub",
-   "label": "[🇫🇷]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 130.5,
-   "exit_ip": "54.36.26.147",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
-   "label": "⚡@BaleNet | چنل کانفیگ رایگان⚡️"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 131.1,
-   "exit_ip": "57.129.76.233",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.76.233:19999#https%3A//t.me/v2ray_Mammad",
-   "label": "https://t.me/v2ray_Mammad"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 131.9,
-   "exit_ip": "193.29.139.171",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@leviko-nl1333.shopingggg.ir:8080#[🇳🇱]t.me/ConfigsHub",
-   "label": "[🇳🇱]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 133.0,
-   "exit_ip": "193.29.139.196",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@leviko-nl1400.shopingggg.ir:8080#[🇳🇱]t.me/ConfigsHub",
-   "label": "[🇳🇱]t.me/ConfigsHub"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 135.6,
-   "exit_ip": "89.222.112.196",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.196:19999#@V2_MOD_SHOP",
-   "label": "@V2_MOD_SHOP"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 136.1,
+   "latency_ms": 124.2,
    "exit_ip": "57.128.117.185",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@57.128.117.185:19999#@V2_MOD_SHOP",
    "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 136.1,
-   "exit_ip": "193.29.139.234",
-   "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#%40Filtershekan_channel%20%7C6",
-   "label": "@Filtershekan_channel |6"
+   "latency_ms": 124.2,
+   "exit_ip": "162.19.82.57",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.19.82.57:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 138.2,
-   "exit_ip": "57.128.141.208",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.128.141.208:19999#%F0%9F%A4%96haj_config1_bot%40%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
-   "label": "🤖haj_config1_bot@| تست رایگان از ربات🤖"
+   "latency_ms": 125.3,
+   "exit_ip": "46.105.222.155",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.155:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 133.2,
+   "exit_ip": "91.134.35.11",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.35.11:19999#[🇫🇷]t.me/ConfigsHub",
+   "label": "[🇫🇷]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 133.9,
+   "exit_ip": "198.244.213.46",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.213.46:19999#haj_config%20%40%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%94%A5%D8%AF%D9%87%20%DA%AF%DB%8C%DA%AF%20%D8%AA%D8%A7%D9%86%D9%84%20%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C%20%D9%81%D9%82%D8%B769%D8%AA%D9%88%D9%85%D9%86%20%D8%8C%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%20%D8%A8%D8%AF%D9%88%D9%86%20%D9%82%D8%B7%D8%B9%DB%8C%F0%9F%98%8D",
+   "label": "haj_config @❤️‍🔥ده گیگ تانل اختصاصی فقط69تومن ،پایدار بدون قطعی😍"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 135.2,
+   "exit_ip": "46.105.222.157",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.157:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 137.1,
+   "exit_ip": "89.222.112.196",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.196:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 142.0,
+   "exit_ip": "89.222.112.208",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-nl9590.shopingggg.ir:19999#[🇳🇱]t.me/ConfigsHub",
+   "label": "[🇳🇱]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 142.3,
+   "exit_ip": "89.222.112.206",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.206:19999?#[🇳🇱]t.me/ConfigsHub",
+   "label": "[🇳🇱]t.me/ConfigsHub"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 145.8,
+   "exit_ip": "89.222.112.198",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-nl8769.shopingggg.ir:19999#%F0%9F%87%B3%F0%9F%87%B1%20Telegram%20%F0%9F%91%89%F0%9F%8F%BD%20@Lent_Gc%207",
+   "label": "🇳🇱 Telegram 👉🏽 @Lent_Gc 7"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 146.3,
+   "exit_ip": "152.233.20.235",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 147.1,
+   "exit_ip": "152.233.20.230",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.230:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
   }
  ],
  "server_ip": "141.227.149.108",
