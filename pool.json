@@ -1,118 +1,118 @@
 {
- "updated": "2027-01-01 20:00:59 UTC",
+ "updated": "2027-01-01 21:00:49 UTC",
  "count": 16,
  "results": [
   {
-   "kind": "vless",
-   "latency_ms": 121.6,
-   "exit_ip": "178.83.210.16",
-   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40hi_proxy_iran",
-   "label": "@hi_proxy_iran"
-  },
-  {
    "kind": "ss",
-   "latency_ms": 126.8,
+   "latency_ms": 116.6,
    "exit_ip": "212.17.233.39",
    "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.45:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
    "label": "🌟 @MTproxy22_v2ray"
   },
   {
-   "kind": "vless",
-   "latency_ms": 131.1,
-   "exit_ip": "57.129.76.111",
-   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.111:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40hi_proxy_iran",
-   "label": "@hi_proxy_iran"
-  },
-  {
    "kind": "ss",
-   "latency_ms": 141.3,
+   "latency_ms": 128.4,
    "exit_ip": "193.29.139.198",
    "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Mm9qN1RmV3dZSUg3SWhzUzVUUjhi@82.38.31.192:8080#%40MiTiVPN%20/%20%F0%9D%91%B5%F0%9D%92%86%F0%9D%92%95%F0%9D%91%B4%F0%9D%92%86%F0%9D%92%8D%F0%9D%92%8A%20%E2%81%B4",
    "label": "@MiTiVPN / 𝑵𝒆𝒕𝑴𝒆𝒍𝒊 ⁴"
   },
   {
-   "kind": "vless",
-   "latency_ms": 144.4,
-   "exit_ip": "91.107.247.173",
-   "raw": "vless://e2532983-7b0e-4210-d4a3-0c1984648fec@[2a01:4f8:1c1b:1635::1]:2080?encryption=none&security=none&type=tcp#%40hi_proxy_iran",
-   "label": "@hi_proxy_iran"
+   "kind": "ss",
+   "latency_ms": 133.8,
+   "exit_ip": "46.105.222.156",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.156:19999#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96",
+   "label": "🤖@BaleNet_robot| تست رایگان از ربات🤖"
   },
   {
    "kind": "ss",
-   "latency_ms": 146.5,
-   "exit_ip": "163.123.193.6",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.177.156:443#%F0%9F%90%B0%20%40Configvibes",
-   "label": "🐰 @Configvibes"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 151.8,
+   "latency_ms": 153.4,
    "exit_ip": "163.123.193.7",
    "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.249.74:443#@MigMigVPNSHOP",
    "label": "@MigMigVPNSHOP"
   },
   {
    "kind": "ss",
-   "latency_ms": 158.9,
+   "latency_ms": 153.8,
+   "exit_ip": "163.123.193.24",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.213.30:443#%F0%9F%8D%92%20%40Configvibes",
+   "label": "🍒 @Configvibes"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 156.2,
+   "exit_ip": "163.123.193.6",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.177.156:443#%F0%9F%90%B0%20%40Configvibes",
+   "label": "🐰 @Configvibes"
+  },
+  {
+   "kind": "vless",
+   "latency_ms": 167.0,
+   "exit_ip": "81.90.29.153",
+   "raw": "vless://2bfcc0a7-aea6-4cae-8de7-bc76921d2326@147.45.50.28:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl02.oasisv.su&sid=e632bdae512b4ccc#@MigMigVPNSHOP",
+   "label": "@MigMigVPNSHOP"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 169.3,
    "exit_ip": "163.123.193.5",
    "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.75.134:443#%F0%9F%8E%89%20%40Configvibes",
    "label": "🎉 @Configvibes"
   },
   {
    "kind": "vless",
-   "latency_ms": 160.6,
-   "exit_ip": "138.199.206.19",
-   "raw": "vless://6393a059-8394-4090-9d13-3cce33354af1@138.199.206.19:7053?security=reality&sni=tgju.org&fp=edge&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&encryption=none&type=tcp#%40AzConffig%20%7C%20DE",
-   "label": "@AzConffig | DE"
-  },
-  {
-   "kind": "ss",
-   "latency_ms": 167.3,
-   "exit_ip": "38.114.120.154",
-   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.154:19999#%F0%9F%8C%90%20%40goololgoo%20%F0%9F%94%90%20%D9%88%DB%8C%E2%80%8C%D9%BE%DB%8C%E2%80%8C%D8%A7%D9%86%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%7C%20Free%20Proxy%F0%9F%92%A5",
-   "label": "🌐 @goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
-  },
-  {
-   "kind": "vless",
-   "latency_ms": 170.8,
+   "latency_ms": 173.4,
    "exit_ip": "5.75.197.4",
    "raw": "vless://8c72a578-562a-4c83-b82b-b4b02b409a36@arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com:8443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com&type=tcp&allowInsecure=1&insecure=1#%E2%9A%A1%EF%B8%8F%20GRID%20TCP%20%7C%20@GridVpnStore",
    "label": "⚡️ GRID TCP | @GridVpnStore"
   },
   {
-   "kind": "ss",
-   "latency_ms": 176.2,
-   "exit_ip": "163.123.193.7",
-   "raw": "ss://2022-blake3-chacha20-poly1305:WMSC2Nq0GUL1TuMM%2B548SQOxkX3l%2F2fvTSdihjaemJA%3D@54.171.74.179:443#%40fr33c0nfig%20%D8%A8%D8%B1%D8%A7%DB%8C%E2%80%8C%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%DB%8C%D9%86%20",
-   "label": "@fr33c0nfig برای‌کانفیگ بیشتر جوین شین "
-  },
-  {
-   "kind": "trojan",
-   "latency_ms": 180.3,
-   "exit_ip": "141.95.110.127",
-   "raw": "trojan://mitivpn@cdn.deep-seek.website:443?type=ws&security=tls&path=%2F31642%2Fmitivpn&host=www.clouds.lifestyle&sni=www.clouds.lifestyle&alpn=h3%2Chttp%2F1.1&fp=chrome&insecure=0&allowInsecure=0#%40MiTiVPN%20/v6%203%20%E2%9A%A1",
-   "label": "@MiTiVPN /v6 3 ⚡"
-  },
-  {
    "kind": "vless",
-   "latency_ms": 182.3,
+   "latency_ms": 185.1,
    "exit_ip": "5.75.197.4",
    "raw": "vless://a57d28f4-108a-4aa3-9051-12486986aae8@arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com:2053?alpn=http%2F1.1&encryption=none&fp=chrome&host=arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com&path=%2Flive%2F2d6897b870&security=tls&sni=arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com&type=ws&allowInsecure=1&insecure=1#%E2%9A%A1%EF%B8%8F%20GRID%20WS%20%7C%20@GridVpnStore",
    "label": "⚡️ GRID WS | @GridVpnStore"
   },
   {
    "kind": "ss",
-   "latency_ms": 189.0,
-   "exit_ip": "163.123.193.7",
-   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6V01TQzJOcTBHVUwxVHVNTSs1NDhTUU94a1gzbC8yZnZUU2RpaGphZW1KQT0@54.171.74.179:443#%F0%9F%8D%BE%20%40Configvibes",
-   "label": "🍾 @Configvibes"
+   "latency_ms": 189.7,
+   "exit_ip": "163.123.193.5",
+   "raw": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.35.162:443#%F0%9F%90%B1%20%40Configvibes",
+   "label": "🐱 @Configvibes"
   },
   {
    "kind": "vless",
-   "latency_ms": 193.6,
-   "exit_ip": "154.47.19.26",
-   "raw": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.26:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#@mtproto_proserver",
-   "label": "@mtproto_proserver"
+   "latency_ms": 191.8,
+   "exit_ip": "138.199.206.19",
+   "raw": "vless://6393a059-8394-4090-9d13-3cce33354af1@138.199.206.19:7053?security=reality&sni=tgju.org&fp=edge&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&encryption=none&type=tcp#%40AzConffig%20%7C%20DE",
+   "label": "@AzConffig | DE"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 198.1,
+   "exit_ip": "142.202.49.79",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.79:19999#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E",
+   "label": "💎یکماهه 60 تومن|@BaleNet_robot💎"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 198.3,
+   "exit_ip": "67.220.95.68",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.68:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F",
+   "label": "⚡@BaleNet | چنل کانفیگ رایگان⚡️"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 201.3,
+   "exit_ip": "23.154.136.104",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.104:19999#%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%9A%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%A0%20%E2%9E%A0%20@ElVPN_Official",
+   "label": "𝗧𝗘𝗟𝗘𝗚𝗥𝗔𝗠 ➠ @ElVPN_Official"
+  },
+  {
+   "kind": "ss",
+   "latency_ms": 204.5,
+   "exit_ip": "172.111.38.206",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.206:19999#@V2_MOD_SHOP",
+   "label": "@V2_MOD_SHOP"
   }
  ],
  "server_ip": "141.227.149.108",
